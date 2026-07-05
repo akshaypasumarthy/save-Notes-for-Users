@@ -1,0 +1,49 @@
+<nav class="nav">
+  <span class="span" ><a a href="Register" style=" text-decoration: none; color: black;">Login</a></span>
+  <span class="span" ><a a href="Register" style=" text-decoration: none; color: black;">Register</a></span>
+</nav>
+<main>
+  <div class="container">
+    <div class="form-container">
+      <form (ngSubmit)="submitHandler()" class="form" [formGroup]="LoginForm" action="post">
+        <p style="font-size: 20px; color: rgba(18, 52, 225, 0.737);; text-align: center;">SignIn Page</p>
+        ID<span style="color: red; vertical-align: top;">*</span>:
+        <input
+          type="number"
+          name="number"
+          formControlName="id"
+          class="input"
+          required
+        />
+        EMAIL<span style="color: red; vertical-align: top;">*</span>:
+        <input
+          type="email"
+          name="email"
+          formControlName="email"
+          class="input"
+          required
+        />
+        <br />
+        PASSWORD<span style="color: red; vertical-align: top;">*</span>:
+        <input
+          type="password"
+          name="password"
+          formControlName="password"
+          class="input"
+          required
+        />
+        <br />
+        <a href="Register" style="text-decoration: none; font-size: 14px; padding: 0px; margin-bottom: 10px;">
+          <span class="span">Don't have an Account? SignUp</span>
+        </a>
+        <br />
+        <button type="submit" name="submit" class="submit">Submit</button>
+      </form>
+    </div>
+  </div>
+  
+</main>
+<div class="footercontainer">
+  <p>Nagarro Training</p>
+</div>
+

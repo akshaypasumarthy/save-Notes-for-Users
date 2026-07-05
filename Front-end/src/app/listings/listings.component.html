@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Records</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+</head>
+<body>
+
+<nav class="nav">
+    <span></span>
+    <span class="logo"><p>STICKY NOTES</p></span>
+    <span class="logout"><button (click)="logout()" class="btn">Logout</button></span>
+</nav>
+
+<main class="container mt-4">
+    <div><a class="add" href="/add">ADD</a></div>
+
+    <div class="row">
+        <div class="col-md-5 mb-4" *ngFor="let record of searchResults">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">{{ record.id }}</h5>
+                    <p class="card-text">{{ record.note }}</p>
+                </div>
+                <button class="delete" (click)="deleteItem(record.id)">Delete</button>
+            </div>
+        </div>
+    </div>
+</main>
+
+<div class="footercontainer">
+    <p>Nagarro Training</p>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.8.2/angular.min.js"></script>
+</body>
+</html>

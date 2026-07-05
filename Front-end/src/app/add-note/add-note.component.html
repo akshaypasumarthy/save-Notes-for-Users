@@ -1,0 +1,32 @@
+<nav class="nav">
+    <span><button (click)="back()" class="btn1">back</button></span>
+    <span class="logo"><p>STICKY NOTES</p></span>
+    <span class="logout"><button (click)="logout()" class="btn">Logout</button></span>
+  </nav>
+  <main>
+    <div class="container">
+      <div class="form-container">
+        <form (ngSubmit)="submitHandler()" class="form" [formGroup]="NoteForm" action="post">
+          <p style="font-size: 20px; color: rgba(18, 52, 225, 0.737);; text-align: center;">ADD NOTE</p>
+          Enter Your Note<span style="color: red; vertical-align: top;">*</span>:
+          <input
+            type="text"
+            name="text"
+            formControlName="note"
+            class="input"
+            required
+          /> 
+          <div class="error-message" style="color: red;" *ngIf="errorMessage">{{ errorMessage }}</div>
+
+          <button type="submit" name="submit" class="submit">Submit</button>
+          
+        </form>
+      </div>
+    </div>
+    
+  </main>
+  <div class="footercontainer">
+    <p>Nagarro Training</p>
+  </div>
+  
+  

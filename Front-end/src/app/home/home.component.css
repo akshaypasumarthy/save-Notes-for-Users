@@ -1,0 +1,46 @@
+.nav{
+    margin: 12px;
+    padding: 24px;
+    background-color: rgba(18, 200, 225, 0.737);
+    border-radius:6px ;
+}
+
+.span{
+    margin-left: 12px;
+}
+.containerStyle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .leftContentStyle {
+    flex: 1;
+    text-align: left;
+    padding: 20px;
+  }
+  
+  .rightImageStyle {
+    flex: 1;
+    text-align: right;
+  }
+  
+  .imageStyle {
+    width: 400px;
+    height: 400px;
+  }
+.footercontainer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 98%;
+    background-color:  rgba(18, 200, 225, 0.737);
+    border-radius: 8px;
+    text-align: center;
+    height:50px ;
+    margin-bottom: 8px;
+    margin-left: 12px;
+    margin-right: 12px;
+  }
+  

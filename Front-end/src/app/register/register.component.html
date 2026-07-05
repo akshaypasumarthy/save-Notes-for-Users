@@ -1,0 +1,99 @@
+<nav class="nav">
+  <span class="span" ><a href="Login" style=" text-decoration: none; color: black;">Login</a></span>
+  <span class="span" ><a href="Register" style=" text-decoration: none; color: black;">Register</a></span>
+</nav>
+<main>
+  <div class="container">
+    <div class="form-container">
+      <form
+        (ngSubmit)="submitHandler()"
+        class="form"
+        [formGroup]="RegisterForm"
+        action="post"
+      >
+        <p
+          style="
+            font-size: 20px;
+            color: rgba(18, 52, 225, 0.737);
+            text-align: center;
+          "
+        >
+          SignUp Page
+        </p><p style="font-size: 12px;">
+        EMAIL<span style="color: red; vertical-align: top">*</span>:</p>
+        <input
+          type="email"
+          name="email"
+          formControlName="email"
+          class="input"
+          required
+        />
+        <div class="side-by-side">
+          <div>
+            <p style="font-size: 12px;">FIRST NAME<span style="color: red; vertical-align: top">*</span>:</p>
+            <input
+              type="text"
+              name="text"
+              formControlName="firstname"
+              class="input"
+              required
+            />
+          </div>
+          <div>
+           <p style="font-size: 12px;"> LAST NAME<span style="color: red; vertical-align: top">*</span>:</p>
+            <input
+              type="text"
+              name="text"
+              formControlName="lastname"
+              class="input"
+              required
+            />
+          </div>
+        </div>
+        <div class="side-by-side">
+          <div>
+            <p style="font-size: 12px;" > ID<span style="color: red; vertical-align: top">*</span>:</p>
+            <input
+              type="number"
+              name="number"
+              formControlName="id"
+              class="input"
+              required
+            />
+          </div>
+          <div>
+           
+            <p style="font-size: 12px;" >ENTER NEW PASSWORD<span style="color: red; vertical-align: top"
+              >*</span
+            >:</p>
+            <input
+              type="password"
+              name="password"
+              formControlName="password"
+              class="input"
+              required
+            />
+          </div>
+        </div>
+        <br />
+        <a
+          href="Login"
+          style="
+            text-decoration: none;
+            font-size: 14px;
+            padding: 0px;
+            margin-bottom: 10px;
+          "
+        >
+          <span class="span">Already have An Account? Sign In</span>
+        </a>
+        <br />
+        <button type="submit" name="submit" class="submit">Submit</button>
+      </form>
+    </div>
+  </div>
+</main>
+<div class="footercontainer">
+  <p>Nagarro Training</p>
+</div>
+<router-outlet></router-outlet>

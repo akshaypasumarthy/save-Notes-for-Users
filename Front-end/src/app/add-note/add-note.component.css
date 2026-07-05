@@ -1,0 +1,89 @@
+.nav{
+  margin: 12px;
+  padding: 24px;
+  background-color: rgba(18, 200, 225, 0.737);
+  border-radius:6px ;
+  display: flex;
+  justify-content: space-between;
+}
+.btn{
+  background-color:rgba(255, 30, 30) ;
+  padding: 10px;
+  border-radius: 5px;
+  text-decoration: none;
+  color: whitesmoke;
+  border: none;
+}
+.btn1{
+  background-color:blue;
+  padding: 10px;
+  border-radius: 5px;
+  text-decoration: none;
+  color: whitesmoke;
+  border:none
+}
+.nav {
+  display: flex;
+  align-items: center; 
+}
+
+.footercontainer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 98%;
+  background-color:  rgba(18, 200, 225, 0.737);
+  border-radius: 8px;
+  text-align: center;
+  height:50px ;
+  margin-bottom: 8px;
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+.form {
+  max-width: 400px;
+  max-height: 400px;
+  margin: 0 auto;
+}
+
+.input {
+  width: 90%;
+  padding: 20px 20px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  transition: border-color 0.3s;
+  height: 10px;
+}
+
+.input:hover {
+  border-color: blue;
+}
+
+.submit {
+  background-color: blue;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.form-container {
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  padding: 20px 40px;
+}
+.delete{
+  border: none;
+  color: red;
+  background-color: red;
+}
